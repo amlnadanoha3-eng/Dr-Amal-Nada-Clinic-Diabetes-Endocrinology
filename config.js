@@ -1,7 +1,7 @@
 /* ===== عدّلي هنا فقط: كل بيانات الموقع ===== */
 window.SITE = {
-  whatsapp: "201000000000",          // رقم الواتساب بصيغة دولية بدون + (مثال مصر: 20100...)
-  phone: "+20 100 000 0000",
+  whatsapp: "201065636555",          // رقم الواتساب بصيغة دولية بدون + (مثال مصر: 20100...)
+  phone: "+20 106 563 6555",
   doctorPhoto: "assets/dr-amal-nada.jpg",                 // مسار الصورة مثل: assets/doctor.jpg (اتركيه فارغاً لعرض مكان الصورة)
   mapUrl: "https://www.google.com/maps?q=Cairo&output=embed", // استبدليه برابط التضمين الخاص بالعيادة
   social: { facebook: "#", instagram: "#", youtube: "#" },
@@ -29,7 +29,7 @@ window.SITE = {
     blogT: "التوعية الصحية", blogS: "مقالات مبسطة لمساعدتك على فهم حالتك", read: "اقرأي المزيد",
     blog: [["التوعية بالسكري","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["صحة الغدة الدرقية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["التغذية الصحية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["التحكم في الكوليسترول","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["الصحة الهرمونية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"]],
     contT: "احجزي موعدك", contS: "تواصلي معنا عبر واتساب وسنرد عليكِ لتأكيد الموعد",
-    info: [["الهاتف","phone"],["العنوان","[عنوان العيادة بالتفصيل، المدينة]"],["مواعيد العمل","[الأيام والساعات]"]],
+    info: [["تليفون العيادة (السكرتيرة)","phone"],["العنوان","[عنوان العيادة بالتفصيل، المدينة]"],["مواعيد العمل","[الأيام والساعات]"]],
     faqT: "الأسئلة الشائعة",
     faq: [
       ["ما الفرق بين السكري من النوع الأول والثاني؟","في النوع الأول يتوقف الجسم عن إنتاج الإنسولين بصورة كبيرة، أما في النوع الثاني فتقل استجابة الجسم للإنسولين وقد يقل إفرازه مع الوقت. يحدد الطبيب النوع والعلاج المناسب بعد التقييم."],
@@ -64,7 +64,7 @@ window.SITE = {
     blogT: "Patient Education", blogS: "Simple articles to help you understand your condition", read: "Read more",
     blog: [["Diabetes awareness","[Article summary: write a short intro here]"],["Thyroid health","[Article summary: write a short intro here]"],["Healthy nutrition","[Article summary: write a short intro here]"],["Cholesterol management","[Article summary: write a short intro here]"],["Hormonal health","[Article summary: write a short intro here]"]],
     contT: "Book your appointment", contS: "Message us on WhatsApp and we will confirm your appointment",
-    info: [["Phone","phone"],["Address","[Clinic address, city]"],["Working hours","[Days and hours]"]],
+    info: [["Clinic phone (secretary)","phone"],["Address","[Clinic address, city]"],["Working hours","[Days and hours]"]],
     faqT: "Frequently Asked Questions",
     faq: [
       ["What is the difference between Type 1 and Type 2 diabetes?","In Type 1 the body largely stops producing insulin; in Type 2 the body responds less to insulin and production may decline over time. Your doctor determines the type and suitable treatment after assessment."],
