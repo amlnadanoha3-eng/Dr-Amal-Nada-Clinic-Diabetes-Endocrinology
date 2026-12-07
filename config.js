@@ -3,7 +3,8 @@ window.SITE = {
   whatsapp: "201065636555",          // رقم الواتساب بصيغة دولية بدون + (مثال مصر: 20100...)
   phone: "+20 106 563 6555",
   doctorPhoto: "assets/dr-amal-nada.jpg",                 // مسار الصورة مثل: assets/doctor.jpg (اتركيه فارغاً لعرض مكان الصورة)
-  mapUrl: "https://www.google.com/maps?q=Cairo&output=embed", // استبدليه برابط التضمين الخاص بالعيادة
+  mapUrl: "https://www.google.com/maps?q=Cr%C3%A9dit%20Agricole%2C%2064%20Makram%20Ebeid%2C%20Nasr%20City%2C%20Cairo&output=embed",
+  mapLink: "https://www.google.com/maps/search/?api=1&query=Cr%C3%A9dit%20Agricole%2C%2064%20Makram%20Ebeid%2C%20Nasr%20City%2C%20Cairo", // يفتح خرائط جوجل للاتجاهات // استبدليه برابط التضمين الخاص بالعيادة
   social: { facebook: "#", instagram: "#", youtube: "#" },
   ar: {
     title: "د. أمل ندا | أستاذ السكري والغدد الصماء",
@@ -29,7 +30,7 @@ window.SITE = {
     blogT: "التوعية الصحية", blogS: "مقالات مبسطة لمساعدتك على فهم حالتك", read: "اقرأي المزيد",
     blog: [["علاج السكري مش بس أدوية","أساس العلاج هو التغذية الصحيحة والحركة والوزن المناسب والبعد عن التوتر، ثم يأتي دور الأدوية والمتابعة الدورية مع الطبيب.","posts/diabetes-not-just-medication.html"],["صحة الغدة الدرقية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["التغذية الصحية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["التحكم في الكوليسترول","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["الصحة الهرمونية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"]],
     contT: "احجزي موعدك", contS: "للحجز والاستفسار: تواصلي معنا هاتفيًا أو عبر واتساب خلال ساعات عمل العيادة، وفي غير ساعات العمل عبر واتساب فقط",
-    info: [["تليفون العيادة (السكرتيرة)","phone"],["العنوان","[عنوان العيادة بالتفصيل، المدينة]"],["مواعيد العمل","السبت والاثنين والثلاثاء: من 5:30 إلى 7:30 مساءً<br>الأحد: من 12:30 ظهرًا إلى 3:00 عصرًا<br>الأربعاء: من 12:00 ظهرًا إلى 4:30 عصرًا"]],
+    info: [["تليفون العيادة (السكرتيرة)","phone"],["العنوان","map:31 ش الفريق علي عامر – مكرم عبيد، ناصية بنك كريدي أجريكول – مدينة نصر، القاهرة<br>الدور الثاني – شقة 5"],["مواعيد العمل","السبت والاثنين والثلاثاء: من 5:30 إلى 7:30 مساءً<br>الأحد: من 12:30 ظهرًا إلى 3:00 عصرًا<br>الأربعاء: من 12:00 ظهرًا إلى 4:30 عصرًا"]],
     faqT: "الأسئلة الشائعة",
     faq: [
       ["ما الفرق بين السكري من النوع الأول والثاني؟","في النوع الأول يتوقف الجسم عن إنتاج الإنسولين بصورة كبيرة، أما في النوع الثاني فتقل استجابة الجسم للإنسولين وقد يقل إفرازه مع الوقت. يحدد الطبيب النوع والعلاج المناسب بعد التقييم."],
@@ -64,7 +65,7 @@ window.SITE = {
     blogT: "Patient Education", blogS: "Simple articles to help you understand your condition", read: "Read more",
     blog: [["Diabetes treatment isn't just medication","Healthy eating, staying active, a healthy weight and less stress come first; then medication and regular follow-up with your doctor.","posts/diabetes-not-just-medication.html"],["Thyroid health","[Article summary: write a short intro here]"],["Healthy nutrition","[Article summary: write a short intro here]"],["Cholesterol management","[Article summary: write a short intro here]"],["Hormonal health","[Article summary: write a short intro here]"]],
     contT: "Book your appointment", contS: "For bookings and enquiries: call or WhatsApp us during clinic working hours; outside working hours, please contact us by WhatsApp only",
-    info: [["Clinic phone (secretary)","phone"],["Address","[Clinic address, city]"],["Working hours","Sat, Mon & Tue: 5:30 – 7:30 PM<br>Sun: 12:30 – 3:00 PM<br>Wed: 12:00 – 4:30 PM"]],
+    info: [["Clinic phone (secretary)","phone"],["Address","map:31 El-Fariq Ali Amer St., Makram Ebeid, at the corner of Crédit Agricole bank – Nasr City, Cairo<br>2nd floor – Apt. 5"],["Working hours","Sat, Mon & Tue: 5:30 – 7:30 PM<br>Sun: 12:30 – 3:00 PM<br>Wed: 12:00 – 4:30 PM"]],
     faqT: "Frequently Asked Questions",
     faq: [
       ["What is the difference between Type 1 and Type 2 diabetes?","In Type 1 the body largely stops producing insulin; in Type 2 the body responds less to insulin and production may decline over time. Your doctor determines the type and suitable treatment after assessment."],
