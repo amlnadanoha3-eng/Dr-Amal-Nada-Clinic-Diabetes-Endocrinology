@@ -29,7 +29,7 @@ window.SITE = {
     blogT: "التوعية الصحية", blogS: "مقالات مبسطة لمساعدتك على فهم حالتك", read: "اقرأي المزيد",
     blog: [["التوعية بالسكري","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["صحة الغدة الدرقية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["التغذية الصحية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["التحكم في الكوليسترول","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["الصحة الهرمونية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"]],
     contT: "احجزي موعدك", contS: "للحجز والاستفسار: تواصلي معنا هاتفيًا أو عبر واتساب خلال ساعات عمل العيادة، وفي غير ساعات العمل عبر واتساب فقط",
-    info: [["تليفون العيادة (السكرتيرة)","phone"],["العنوان","[عنوان العيادة بالتفصيل، المدينة]"],["مواعيد العمل","من السبت إلى الأربعاء"]],
+    info: [["تليفون العيادة (السكرتيرة)","phone"],["العنوان","[عنوان العيادة بالتفصيل، المدينة]"],["مواعيد العمل","السبت والاثنين والثلاثاء: من 5:30 إلى 7:30 مساءً<br>الأحد: من 12:30 ظهرًا إلى 3:00 عصرًا<br>الأربعاء: من 12:00 ظهرًا إلى 4:30 عصرًا"]],
     faqT: "الأسئلة الشائعة",
     faq: [
       ["ما الفرق بين السكري من النوع الأول والثاني؟","في النوع الأول يتوقف الجسم عن إنتاج الإنسولين بصورة كبيرة، أما في النوع الثاني فتقل استجابة الجسم للإنسولين وقد يقل إفرازه مع الوقت. يحدد الطبيب النوع والعلاج المناسب بعد التقييم."],
@@ -64,7 +64,7 @@ window.SITE = {
     blogT: "Patient Education", blogS: "Simple articles to help you understand your condition", read: "Read more",
     blog: [["Diabetes awareness","[Article summary: write a short intro here]"],["Thyroid health","[Article summary: write a short intro here]"],["Healthy nutrition","[Article summary: write a short intro here]"],["Cholesterol management","[Article summary: write a short intro here]"],["Hormonal health","[Article summary: write a short intro here]"]],
     contT: "Book your appointment", contS: "For bookings and enquiries: call or WhatsApp us during clinic working hours; outside working hours, please contact us by WhatsApp only",
-    info: [["Clinic phone (secretary)","phone"],["Address","[Clinic address, city]"],["Working hours","Saturday to Wednesday"]],
+    info: [["Clinic phone (secretary)","phone"],["Address","[Clinic address, city]"],["Working hours","Sat, Mon & Tue: 5:30 – 7:30 PM<br>Sun: 12:30 – 3:00 PM<br>Wed: 12:00 – 4:30 PM"]],
     faqT: "Frequently Asked Questions",
     faq: [
       ["What is the difference between Type 1 and Type 2 diabetes?","In Type 1 the body largely stops producing insulin; in Type 2 the body responds less to insulin and production may decline over time. Your doctor determines the type and suitable treatment after assessment."],
