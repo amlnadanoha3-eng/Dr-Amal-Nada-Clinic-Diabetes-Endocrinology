@@ -2,7 +2,7 @@
 window.SITE = {
   whatsapp: "201000000000",          // رقم الواتساب بصيغة دولية بدون + (مثال مصر: 20100...)
   phone: "+20 100 000 0000",
-  doctorPhoto: "",                   // مسار الصورة مثل: assets/doctor.jpg (اتركيه فارغاً لعرض مكان الصورة)
+  doctorPhoto: "assets/dr-amal-nada.jpg",                 // مسار الصورة مثل: assets/doctor.jpg (اتركيه فارغاً لعرض مكان الصورة)
   mapUrl: "https://www.google.com/maps?q=Cairo&output=embed", // استبدليه برابط التضمين الخاص بالعيادة
   social: { facebook: "#", instagram: "#", youtube: "#" },
   ar: {
