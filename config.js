@@ -28,7 +28,7 @@ window.SITE = {
     why: ["خطط علاجية فردية","رعاية طبية قائمة على الأدلة","تقييم هرموني شامل","متابعة منتظمة","تثقيف المريض","رعاية ودودة وداعمة"],
     blogT: "التوعية الصحية", blogS: "مقالات مبسطة لمساعدتك على فهم حالتك", read: "اقرأي المزيد",
     blog: [["التوعية بالسكري","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["صحة الغدة الدرقية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["التغذية الصحية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["التحكم في الكوليسترول","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"],["الصحة الهرمونية","[ملخص المقال: اكتبي هنا مقدمة قصيرة]"]],
-    contT: "احجزي موعدك", contS: "للحجز والاستفسار تواصلي معنا هاتفيًا أو عبر واتساب خلال ساعات عمل العيادة",
+    contT: "احجزي موعدك", contS: "للحجز والاستفسار: تواصلي معنا هاتفيًا أو عبر واتساب خلال ساعات عمل العيادة، وفي غير ساعات العمل عبر واتساب فقط",
     info: [["تليفون العيادة (السكرتيرة)","phone"],["العنوان","[عنوان العيادة بالتفصيل، المدينة]"],["مواعيد العمل","[الأيام والساعات]"]],
     faqT: "الأسئلة الشائعة",
     faq: [
@@ -63,7 +63,7 @@ window.SITE = {
     why: ["Individualized treatment plans","Evidence-based medical care","Comprehensive hormonal assessment","Regular follow-up","Patient education","Friendly, supportive care"],
     blogT: "Patient Education", blogS: "Simple articles to help you understand your condition", read: "Read more",
     blog: [["Diabetes awareness","[Article summary: write a short intro here]"],["Thyroid health","[Article summary: write a short intro here]"],["Healthy nutrition","[Article summary: write a short intro here]"],["Cholesterol management","[Article summary: write a short intro here]"],["Hormonal health","[Article summary: write a short intro here]"]],
-    contT: "Book your appointment", contS: "For bookings and enquiries, call or WhatsApp us during clinic working hours",
+    contT: "Book your appointment", contS: "For bookings and enquiries: call or WhatsApp us during clinic working hours; outside working hours, please contact us by WhatsApp only",
     info: [["Clinic phone (secretary)","phone"],["Address","[Clinic address, city]"],["Working hours","[Days and hours]"]],
     faqT: "Frequently Asked Questions",
     faq: [
