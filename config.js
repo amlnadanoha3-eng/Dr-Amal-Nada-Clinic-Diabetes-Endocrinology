@@ -3,8 +3,8 @@ window.SITE = {
   whatsapp: "201065636555",          // رقم الواتساب بصيغة دولية بدون + (مثال مصر: 20100...)
   phone: "+20 106 563 6555",
   doctorPhoto: "assets/dr-amal-nada.jpg",                 // مسار الصورة مثل: assets/doctor.jpg (اتركيه فارغاً لعرض مكان الصورة)
-  mapUrl: "https://www.google.com/maps?q=Cr%C3%A9dit%20Agricole%2C%2064%20Makram%20Ebeid%2C%20Nasr%20City%2C%20Cairo&output=embed",
-  mapLink: "https://www.google.com/maps/search/?api=1&query=Cr%C3%A9dit%20Agricole%2C%2064%20Makram%20Ebeid%2C%20Nasr%20City%2C%20Cairo", // يفتح خرائط جوجل للاتجاهات // استبدليه برابط التضمين الخاص بالعيادة
+  mapUrl: "https://www.google.com/maps?q=%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%2031%20%D8%B4%20%D8%B9%D9%84%D9%8A%20%D8%B9%D8%A7%D9%85%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9&output=embed",
+  mapLink: "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%2031%20%D8%B4%20%D8%B9%D9%84%D9%8A%20%D8%B9%D8%A7%D9%85%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9", // يفتح خرائط جوجل للاتجاهات // استبدليه برابط التضمين الخاص بالعيادة
   social: { facebook: "#", instagram: "#", youtube: "#" },
   ar: {
     title: "د. أمل ندا | أستاذ السكري والغدد الصماء",
