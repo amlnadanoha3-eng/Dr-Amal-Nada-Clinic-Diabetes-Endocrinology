@@ -30,7 +30,7 @@ function render() {
 <div class="grid g3">${T.services.map(s => `<div class="card rv">${ic(s[0])}<h3>${s[1]}</h3><ul>${s[2].map(i => `<li>${i}</li>`).join("")}</ul></div>`).join("")}</div></div></section>
 <section id="why" class="alt"><div class="w"><h2>${T.whyT}</h2><div class="grid g3" style="margin-top:36px">${T.why.map(x => `<div class="card why rv"><i>✓</i>${x}</div>`).join("")}</div></div></section>
 <section id="blog"><div class="w"><h2>${T.blogT}</h2><p class="lead">${T.blogS}</p>
-<div class="grid g3">${T.blog.map(b => `<article class="card art rv"><div class="tag"></div><h3>${b[0]}</h3><p style="color:var(--mut)">${b[1]}</p><a href="#">${T.read}</a></article>`).join("")}</div></div></section>
+<div class="grid g3">${T.blog.map(b => `<article class="card art rv"><div class="tag"></div><h3>${b[0]}</h3><p style="color:var(--mut)">${b[1]}</p><a href="${b[2]||"#"}">${T.read}</a></article>`).join("")}</div></div></section>
 <section id="contact" class="alt"><div class="w"><div class="cta rv"><h2>${T.contT}</h2><p class="lead">${T.contS}</p>
 <div class="cinfo">${T.info.map(i => `<div><span>${i[0]}</span>${i[1] === "phone" ? `<a href="tel:${S.phone.replace(/\s/g, "")}" dir="ltr">${S.phone}</a>` : i[1]}</div>`).join("")}</div>
 ${bookBtn}<iframe loading="lazy" src="${S.mapUrl}" title="map"></iframe></div></div></section>
