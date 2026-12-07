@@ -33,7 +33,7 @@ function render() {
 <div class="grid g3">${T.blog.map(b => `<article class="card art rv"><div class="tag"></div><h3>${b[0]}</h3><p style="color:var(--mut)">${b[1]}</p><a href="${b[2]||"#"}">${T.read}</a></article>`).join("")}</div></div></section>
 <section id="contact" class="alt"><div class="w"><div class="cta rv"><h2>${T.contT}</h2><p class="lead">${T.contS}</p>
 <div class="cinfo">${T.info.map(i => `<div><span>${i[0]}</span>${i[1] === "phone" ? `<a href="tel:${S.phone.replace(/\s/g, "")}" dir="ltr">${S.phone}</a>` : String(i[1]).startsWith("map:") ? `<a href="${S.mapLink||"#"}" target="_blank" rel="noopener">${i[1].slice(4)} 📍</a>` : i[1]}</div>`).join("")}</div>
-${bookBtn}<iframe loading="lazy" src="${S.mapUrl}" title="map"></iframe></div></div></section>
+${bookBtn}${T.mapLabel ? `<p style="margin:18px 0 8px;font-weight:700">${T.mapLabel}</p>` : ""}<iframe loading="lazy" src="${S.mapUrl}" title="map"></iframe></div></div></section>
 <section id="faq"><div class="w" style="max-width:820px"><h2 style="margin-bottom:32px">${T.faqT}</h2>
 ${T.faq.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("")}</div></section>
 </main>

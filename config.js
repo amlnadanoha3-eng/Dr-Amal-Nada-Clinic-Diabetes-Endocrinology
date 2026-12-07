@@ -3,8 +3,8 @@ window.SITE = {
   whatsapp: "201065636555",          // رقم الواتساب بصيغة دولية بدون + (مثال مصر: 20100...)
   phone: "+20 106 563 6555",
   doctorPhoto: "assets/dr-amal-nada.jpg",                 // مسار الصورة مثل: assets/doctor.jpg (اتركيه فارغاً لعرض مكان الصورة)
-  mapUrl: "https://www.google.com/maps?q=%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%2031%20%D8%B4%20%D8%B9%D9%84%D9%8A%20%D8%B9%D8%A7%D9%85%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9&output=embed",
-  mapLink: "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%20%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D8%8C%2031%20%D8%B4%20%D8%B9%D9%84%D9%8A%20%D8%B9%D8%A7%D9%85%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9", // يفتح خرائط جوجل للاتجاهات // استبدليه برابط التضمين الخاص بالعيادة
+  mapUrl: "https://www.google.com/maps?q=30.061779,31.343774&z=17&output=embed",
+  mapLink: "https://www.google.com/maps/search/?api=1&query=30.061779%2C31.343774", // يفتح خرائط جوجل للاتجاهات // استبدليه برابط التضمين الخاص بالعيادة
   social: { facebook: "#", instagram: "#", youtube: "#" },
   ar: {
     title: "د. أمل ندا | أستاذ السكري والغدد الصماء",
@@ -39,7 +39,8 @@ window.SITE = {
       ["ما أعراض اضطرابات الهرمونات؟","تتنوع الأعراض حسب الغدة المصابة، وقد تشمل الإرهاق وتغيّر الوزن واضطراب الدورة أو تغيّرات في المزاج. الأعراض وحدها لا تكفي للتشخيص ويلزم تقييم طبي."],
       ["كم مرة يجب أن يتابع مريض السكري؟","يختلف ذلك من مريض لآخر حسب نوع السكري ومدى انتظام السكر، ويحدده الطبيب بما يناسب حالتك."]],
     disc: "المحتوى المعروض لأغراض التوعية فقط ولا يغني عن الاستشارة الطبية. استشيري طبيبك قبل اتخاذ أي قرار علاجي. في الحالات الطارئة توجهي لأقرب مستشفى.",
-    rights: "جميع الحقوق محفوظة", links: "روابط سريعة", lang: "English"
+    rights: "جميع الحقوق محفوظة", links: "روابط سريعة", lang: "English",
+    mapLabel: "📍 عيادة د. أمل محمد ندا – الدور الثاني، شقة 5"
   },
   en: {
     title: "Dr. Amal Nada | Professor of Diabetes & Endocrinology",
@@ -74,6 +75,7 @@ window.SITE = {
       ["What are the symptoms of hormonal disorders?","Symptoms vary by gland and may include fatigue, weight changes, menstrual irregularity or mood changes. Symptoms alone cannot confirm a diagnosis; a medical evaluation is needed."],
       ["How often should diabetic patients follow up?","It varies by diabetes type and glucose control, and your doctor will set the schedule that suits you."]],
     disc: "Content is for educational purposes only and is not a substitute for medical consultation. Consult your doctor before any treatment decision. In emergencies, go to the nearest hospital.",
-    rights: "All rights reserved", links: "Quick links", lang: "العربية"
+    rights: "All rights reserved", links: "Quick links", lang: "العربية",
+    mapLabel: "📍 Dr. Amal Mohamed Nada Clinic – 2nd floor, Apt. 5"
   }
 };
