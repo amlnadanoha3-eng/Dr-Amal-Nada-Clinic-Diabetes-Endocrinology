@@ -6,17 +6,17 @@ window.SITE = {
   mapUrl: "https://www.google.com/maps?q=Cairo&output=embed", // استبدليه برابط التضمين الخاص بالعيادة
   social: { facebook: "#", instagram: "#", youtube: "#" },
   ar: {
-    title: "د. [الاسم الكامل] | استشارية السكري والغدد الصماء",
+    title: "د. أمل ندى | أستاذة السكري والغدد الصماء",
     desc: "عيادة متخصصة في السكري والغدد الصماء: تشخيص دقيق، متابعة متخصصة، وخطط علاجية تناسب كل مريض.",
-    brand: "د. [الاسم الكامل]", spec: "السكري والغدد الصماء",
+    brand: "د. أمل ندى", spec: "السكري والغدد الصماء",
     nav: [["about","عن الدكتورة"],["services","الخدمات"],["why","لماذا نحن"],["blog","التوعية"],["faq","الأسئلة"],["contact","احجزي"]],
     book: "احجزي موعدك الآن", waMsg: "مرحباً، أود حجز موعد في العيادة.",
     h1: "رعاية متخصصة لمرضى السكري والغدد الصماء",
     sub: "تشخيص دقيق، متابعة متخصصة، وخطط علاجية تناسب احتياجات كل مريض.",
     explore: "اكتشفي خدماتنا", photoNote: "مكان صورة الدكتورة",
     aboutT: "عن الدكتورة",
-    aboutP: "نؤمن بأن العلاقة القائمة على الثقة والتواصل الواضح هي أساس نجاح العلاج. [اكتبي هنا نبذة شخصية قصيرة عنك].",
-    facts: [["الاسم الكامل","[الاسم الكامل للدكتورة]"],["المؤهلات العلمية","[الدرجات العلمية والجامعات]"],["سنوات الخبرة","[عدد سنوات الخبرة]"],["العضويات والشهادات","[العضويات المهنية والشهادات]"],["مجالات الخبرة السريرية","[مجالات الخبرة]"]],
+    aboutP: "د. أمل ندى أستاذة الغدد الصماء والسكري بكلية الطب – جامعة المنصورة، بخبرة تتجاوز 20 عامًا. نؤمن بأن العلاقة القائمة على الثقة والتواصل الواضح هي أساس نجاح العلاج.",
+    facts: [["الاسم الكامل","د. أمل ندى"],["المؤهلات العلمية","أستاذة الغدد الصماء والسكري، كلية الطب – جامعة المنصورة؛ شهادة التخصص الدقيق في الغدد الصماء (المملكة المتحدة)؛ دبلوم الطب الإنجابي – جنوب ويلز"],["سنوات الخبرة","أكثر من 20 عامًا"],["العضويات والشهادات","عضوية الكلية الملكية للأطباء (المملكة المتحدة)؛ زمالة الكلية الملكية للأطباء بإدنبرة"],["مجالات الخبرة السريرية","جميع أنواع السكري؛ اضطرابات الغدة الدرقية والجارات الدرقية والنخامية والكظرية؛ اضطرابات الدورة الشهرية؛ مشكلات الخصوبة المرتبطة بالاضطرابات الهرمونية؛ ارتفاع ضغط الدم؛ ارتفاع دهون الدم؛ اضطرابات الوزن"]],
     servT: "التخصصات والخدمات", servS: "رعاية شاملة لاضطرابات الهرمونات والأيض",
     services: [
       ["drop","السكري",["السكري من النوع الأول","السكري من النوع الثاني","سكري الحمل","إدارة السكري والمتابعة","العلاج بالإنسولين ومراقبة السكر"]],
@@ -41,17 +41,17 @@ window.SITE = {
     rights: "جميع الحقوق محفوظة", links: "روابط سريعة", lang: "English"
   },
   en: {
-    title: "Dr. [Full Name] | Diabetes & Endocrinology Specialist",
+    title: "Dr. Amal Nada | Professor of Diabetes & Endocrinology",
     desc: "Specialist diabetes and endocrinology clinic: accurate diagnosis, specialist follow-up, and treatment plans tailored to every patient.",
-    brand: "Dr. [Full Name]", spec: "Diabetes & Endocrinology",
+    brand: "Dr. Amal Nada", spec: "Diabetes & Endocrinology",
     nav: [["about","About"],["services","Services"],["why","Why Us"],["blog","Education"],["faq","FAQ"],["contact","Book"]],
     book: "Book your appointment", waMsg: "Hello, I would like to book an appointment.",
     h1: "Specialist care for diabetes and endocrine disorders",
     sub: "Accurate diagnosis, specialist follow-up, and treatment plans tailored to each patient's needs.",
     explore: "Explore our services", photoNote: "Doctor's portrait placeholder",
     aboutT: "About the Doctor",
-    aboutP: "We believe trust and clear communication are the foundation of successful treatment. [Write a short personal introduction here].",
-    facts: [["Full name","[Doctor's full name]"],["Qualifications","[Degrees and universities]"],["Years of experience","[Years of experience]"],["Memberships & certifications","[Professional memberships and certificates]"],["Clinical expertise","[Areas of clinical expertise]"]],
+    aboutP: "Dr. Amal Nada is Professor of Endocrinology and Diabetes at the Faculty of Medicine, Mansoura University, with more than 20 years of experience. We believe trust and clear communication are the foundation of successful treatment.",
+    facts: [["Full name","Dr. Amal Nada"],["Qualifications","Professor of Endocrinology and Diabetes, Faculty of Medicine, Mansoura University; Specialty Certificate in Endocrinology (UK); Diploma in Reproductive Medicine, South Wales"],["Years of experience","More than 20 years"],["Memberships & certifications","Member of the Royal College of Physicians (UK); Fellow of the Royal College of Physicians of Edinburgh"],["Clinical expertise","All types of diabetes mellitus; thyroid, parathyroid, pituitary and adrenal disorders; menstrual irregularities; fertility issues related to hormonal disturbance; hypertension; hyperlipidemia; abnormal body weight"]],
     servT: "Specialties & Services", servS: "Comprehensive care for hormonal and metabolic disorders",
     services: [
       ["drop","Diabetes Mellitus",["Type 1 diabetes","Type 2 diabetes","Gestational diabetes","Diabetes management & follow-up","Insulin therapy & glucose monitoring"]],
