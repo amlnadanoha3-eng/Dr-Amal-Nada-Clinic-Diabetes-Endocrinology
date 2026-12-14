@@ -15,6 +15,13 @@ body{margin:0;background:#EEF2FD;font-family:'Cairo',sans-serif;color:#23356E}
 .frame{max-width:1080px;margin:16px auto 32px;padding:0 16px}
 .box{position:relative;width:100%;aspect-ratio:1080/1350;overflow:hidden;border-radius:16px;box-shadow:0 10px 30px rgba(35,53,110,.18)}
 .box>.post{position:absolute;top:0;right:0;transform-origin:top right}
+@media (max-width:760px){
+.frame{padding:0 8px;margin:8px auto 24px}
+.box{aspect-ratio:auto}
+.box>.post{position:static;transform:none!important;zoom:.58}
+.box>.post>div{width:auto!important;height:auto!important}
+.box>.post>div>div>div:first-child>svg{width:120px!important;height:120px!important;align-self:flex-start}
+}
 </style>
 </head>
 <body>
