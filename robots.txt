@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dramalclinic.com/sitemap.xml
+Disallow: /google-posts/
